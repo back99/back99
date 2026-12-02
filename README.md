@@ -25,7 +25,7 @@ The cost? 50% over-spending, 30% latency you can't fix with caching, and an LLM 
 **🔬 HPC + ML Research at SLU HPC Lab (M.S. CS, Dec 2026):**
 - Federated Learning parallelization with empirical Amdahl analysis (1.27× stable speedup, ~24% parallel fraction ceiling proven); now extending to multi-node FL + FedAsync on the SLU Libra cluster
 - Gaussian Process Regression + LSTM pipeline for clinical force prediction with uncertainty estimation, on NVIDIA L40S under SLURM
-- HPC-CARLA: closed-loop evaluation of autonomous-driving agents on HPC with GIST (2 nodes × 8 A100, SLURM + Singularity) — contributed the watchdog + auto-resubmission job chain; co-authored paper accepted at WORKS 2026 (SC26 workshop)
+- HPC-CARLA: closed-loop evaluation of autonomous-driving agents on HPC with GIST (2 nodes × 8 A100, SLURM + Singularity) — contributed the watchdog + auto-resubmission job chain; co-authored paper published at WORKS 2026 (SC26 Workshops, IEEE) — [paper](https://www.computer.org/csdl/proceedings-article/sc-w/2026/122100a575/2lkuEbYj7cQ)
 
 **☁️ Production AWS at scale (DoveRunner, 2023–2025):**
 - Redesigned a synchronous-RDB watermark token system into a **Lambda + Redis + SQS/SNS** architecture → **5M+ tokens issued** across Seoul and Oregon, later Frankfurt, with a **30% latency reduction**
@@ -60,7 +60,7 @@ Mid-level (SDE II / SWE II) roles in:
   - **Verifying the agents:** ran the PI's 15 crisis scenarios against the real model and found a sentence both the rules and the AI pass missed → added a pattern and a regression scenario; checked a "mobile voice works" report and found zero STT calls → split into a device test; rolled back a breaking deploy instead of patching prod, then diagnosed on a branch and reintroduced it  
   **Stack:** FastAPI, React + TypeScript, React Native, PostgreSQL, Claude API, Claude Code, AWS (Transcribe, Polly, EC2), Docker, GitHub Actions
 
-### ✅ HPC-CARLA: Closed-Loop Evaluation of Autonomous-Driving Agents on HPC — **Paper accepted at WORKS 2026 (SC26 workshop), with GIST AIGS** [📄 Read More](https://github.com/back99/HPC-CARLA)
+### ✅ HPC-CARLA: Closed-Loop Evaluation of Autonomous-Driving Agents on HPC — **Paper published at WORKS 2026 (SC26 Workshops, IEEE), with GIST AIGS** [📄 Paper](https://www.computer.org/csdl/proceedings-article/sc-w/2026/122100a575/2lkuEbYj7cQ) [📄 Read More](https://github.com/back99/HPC-CARLA)
 - Co-authored (2nd author) a system that runs **closed-loop CARLA evaluation** of six public agents (TCP, InterFuser, CILRS, NEAT, Roach, LAV) as declarative YAML pipelines over one stage library, across **2 nodes × 8 NVIDIA A100 GPUs** with **SLURM** and **Singularity/Apptainer**
 - Contributed the **watchdog + automatic-resubmission job chain** so long-running evaluation jobs survive crashes and allocation expiry without manual intervention
 - System results: persistent per-GPU CARLA servers reuse the ~120s boot across jobs; episode-granular accounting recovered **94% of 13,059 route evaluations** from jobs that job-level accounting would have discarded  
